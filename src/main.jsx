@@ -1,0 +1,16 @@
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.jsx";
+import { BrowserRouter } from "react-router";
+import { ToastContainer } from "react-toastify";
+import RecipeContext from "./context/RecipeContext.jsx";
+import "react-toastify/dist/ReactToastify.css";
+
+createRoot(document.getElementById("root")).render(
+  <RecipeContext>
+    <BrowserRouter>
+      <App />
+      <ToastContainer position="top-right" autoClose={2500} theme="colored" />
+    </BrowserRouter>
+  </RecipeContext>,
+);
